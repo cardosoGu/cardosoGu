@@ -12,7 +12,7 @@
 
   <p>
     <strong>Backend Developer</strong><br/>
-    Node.js • TypeScript • MongoDB • APIs • Software Engineering
+    Node.js • TypeScript • MongoDB • SQL • APIs • Software Engineering
   </p>
 
   <p>
@@ -46,17 +46,15 @@
 
 ---
 
-## Sobre mim
+## About me
 
-Sou **Backend Developer** com foco no desenvolvimento de APIs e sistemas utilizando principalmente **Node.js, TypeScript e MongoDB**.
+I'm a **Backend Developer** focused on building APIs and backend systems, primarily working with **Node.js, TypeScript, and MongoDB**.
 
-Minha atuação envolve desde a **especificação** até a implementação das soluções. Busco compreender o problema e os requisitos do negócio antes de definir a abordagem técnica, sempre considerando aspectos como arquitetura, segurança, performance e escalabilidade.
+I enjoy understanding problems, exploring different approaches, and turning business requirements into practical software solutions. I believe good software goes beyond making things work — it should also be reliable, maintainable, and well-designed.
 
-Tenho experiência com diferentes desafios de backend, incluindo autenticação e autorização, integrações externas, pagamentos, bancos de dados SQL e NoSQL, cache, processamento assíncrono e testes. Meu objetivo é construir sistemas **bem estruturados, escaláveis e sustentáveis**, com código organizado e decisões técnicas coerentes com o contexto do projeto.
+I'm particularly interested in software architecture, system design, performance, and security. I enjoy tackling challenges, improving existing solutions, and understanding the reasoning behind technical decisions.
 
-Além da atuação profissional, desenvolvo **projetos pessoais** para aprofundar meus conhecimentos, experimentar diferentes tecnologias e colocar em prática conceitos de engenharia de software.
-
-Atualmente, curso graduação na área de tecnologia e possuo **inglês nível B2 (Upper-Intermediate)**.
+Outside of my professional work, I build personal projects to explore new technologies, experiment with different approaches, and continuously improve my development skills.
 
 ---
 
